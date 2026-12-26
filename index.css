@@ -1,0 +1,161 @@
+ol {
+  list-style: dot;
+}
+ul {
+  list-style-type: disc;
+}
+
+/*以下table便沒有邊線,沒有分隔空間*/
+/*table {
+   border-collapse: collapse;
+   border-spacing: 0;
+}
+*/
+/*separate=便有border線了*/
+table {
+  border-collapse: separate;
+  -webkit-border-horizontal-spacing: 2px;
+  -webkit-border-vertical-spacing: 2px;
+}
+/*border-horizontal-spacing表格上,下之間有2px的空間,0px,便沒有*/
+/*border-vertical-spacing表格上右,下之間有2px的空間,0px,便沒有*/
+
+/*The link of Google Font All*/
+@import url('https://fonts.googleapis.com/css?family=open+Sans&display=swap');
+/*https://yeun.github.io/open-color/*/
+@import url('https://fonts.googleapis.com/earlyaccess/cwtexkai.css');
+/*adobe楷體中文  ,code: font-family: "cwTeKai", serif; */
+@import url('https://fonts.googleapis.com/earlyaccess/cwtexming.css');
+/*adobe明細體中文,  code: font-family:"cwTeMing", serif*/
+@import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
+/*瘦長標題字*/
+@import url('https://fonts.googleapis.com/css?family=Ubuntu');
+/*瘦長中體內文字字*/
+@import url('https://fonts.googleapis.com/css?family=Noto+sans+TC:100,200,400,500,600,700,800,900&display=swap');
+/*思源正黑體英文,   code: font-family: "Noto sans TC", sans-serif; */
+@import url("https://fonts.googleapis.com/css2?family='Roboto', sans-serif");
+/*adobe中細體英文,端正方字 'Roboto', sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+/*poppins 是瘦長中型英文字體*/
+@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
+/*英文正體小圓角,大方好看*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+/*英文中型大小,線形字*/
+@import url('https://fonts.googleapis.com/css?family=Questrial&display=swap');
+/*英文正字*/
+@import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
+
+/*white-space system(px)
+  2/4/6/8/12/16/24/32/48/64/80/96/128/
+*/
+
+/*
+  font size:
+   16px X  
+  16px X 62.5% = 10px;
+   16px X 75% = 12px;
+   16px X 87.5%=14px;
+*/
+:root {
+  --background-color: #4682b4;
+  --color1: #ffffff;
+  --color2: #8dd8f1;
+  --primary-color: --shades-color: --accent-color: ;
+}
+
+* {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-size: 87.5%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Muli', sans-serif;
+  background-color: var(--background-color);
+  color: var(--color1);
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background-color: #00000060;
+  padding: 20px 40px;
+  border-radius: 5px;
+}
+.container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--color1);
+}
+
+.container a {
+  text-decoration: none;
+  color: var(--color2);
+}
+
+.btn {
+  cursor: pointer;
+  display: inline-block;
+  width: 100%;
+  background-color: var(--color2);
+  padding: 15px;
+  font-size: 1.2rem;
+  font-family: inherit;
+  border: 0;
+  border-radius: 5px;
+}
+.btn:focus {
+  outline: 0;
+}
+.btn:active {
+  transform: scale(0.95);
+}
+.text {
+  margin-top: 30px;
+}
+.form-control {
+  position: relative;
+  display: block;
+  margin: 20px 0 40px;
+  width: 300px;
+}
+.form-control input {
+  background-color: transparent;
+  outline: none;
+  border: 0;
+  border-bottom: 2px solid var(--color1);
+  width: 100%;
+  padding: 5px 0;
+  color: var(--color1);
+}
+.form-control input:focus,
+.form-control input:valid {
+  outline: 0;
+}
+.form-control label {
+  position: absolute;
+  top: -5px;
+  left: 0;
+  cursor: pointer;
+}
+
+.form-control label span {
+  display: inline-block;
+  font-size: 18px;
+  min-width: 5px;
+  transition: 0.3s cubic-bezier(0, 0, 1, 1);
+}
+
+.form-control input:focus + label span,
+.form-control input:valid + label span {
+  color: var(--color2);
+  transform: translateY(-30px);
+}
